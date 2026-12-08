@@ -77,8 +77,9 @@ GEMINI_EST_OUTPUT_TOKENS = 2048
 
 # quality-descending, so the 500-rpd model is the safety net rather than the default
 GEMINI_TEXT_MODELS: list[ModelLimit] = [
+    ModelLimit("gemini-4-hydrogen", rpd=20, rpm=5, tpm=250_000),
+    ModelLimit("gemini-3.8-flash", rpd=20, rpm=5, tpm=250_000),
     ModelLimit("gemini-3.6-flash", rpd=20, rpm=5, tpm=250_000),
-    ModelLimit("gemini-3.5-flash", rpd=20, rpm=5, tpm=250_000),
     ModelLimit("gemini-3.5-flash-lite", rpd=20, rpm=5, tpm=250_000),
     ModelLimit("gemini-3.1-flash-lite", rpd=500, rpm=15, tpm=250_000),
 ]
@@ -92,10 +93,13 @@ OPENROUTER_DEADLINE_S = 120.0
 OPENROUTER_MODELS = [  # tried in order
     "openrouter/google/gemma-4-31b-it:free",
     "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+    "openrouter/nvidia/nemotron-3.5-super-vl:free",
+    "openrouter/meta/muse-ember-1.1:free",
+    "openrouter/particle-ai/particle-1:free",
     "openrouter/google/gemma-4-26b-a4b-it:free",
-    "openrouter/nvidia/nemotron-3-super-120b-a12b:free",
-    "openrouter/nvidia/nemotron-3-nano-30b-a3b:free",
-    "openrouter/openai/gpt-oss-20b:free",
+    "openrouter/nvidia/nemotron-3.5-lightning:free",
+    "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "openrouter/openrouter/free",
 ]
 
 # ----- Search -----

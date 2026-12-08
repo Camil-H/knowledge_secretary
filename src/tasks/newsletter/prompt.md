@@ -11,7 +11,7 @@ below by what each item IS — its stage in the drug-development lifecycle or it
 feed it came from.
 
 # Output sections
-Use these exact headers, in this order; omit any that end up empty:
+Use these exact section names, in this order; omit any that end up empty:
 
 1. **Discovery & Translational Science** — targets, mechanisms, biomarkers, preclinical and
    translational research, and reviews of the science.
@@ -59,12 +59,44 @@ Write scientific notation as Unicode characters. Never use LaTeX, and never wrap
 - Ranges and comparisons: `0.51–0.91`, `p < 0.001`, `≤`, `≥`, `±`, `~`, `×`
 - Plain words stay plain: write `1.8-fold`, not a formula.
 
-# Format (output Markdown)
-- One entry per item under its section, e.g.
-  `**[Big Pharma]** **Sanofi shelves amlitelimab** [BioPharma Dive](https://…)`
-  followed by 1–3 tight bullets of substance.
-- The title is plain bold text and is never a link. The source name carries the link.
-- End with a short **Worth watching** line only if genuinely warranted.
+# Format (output Markdown) — EXACT TEMPLATE, identical every day
+Follow this layout character for character. Do not vary header levels, bullet markers, spacing, or
+entry style from day to day.
+
+```
+**Discovery & Translational Science**
+
+**[Biotech]** **CRBN-PROTACs induce eEF1A degradation via RNF25 recruitment** [PubMed](https://…)
+
+- First bullet of substance.
+- Second bullet of substance.
+
+**Compartmentalized bile acid metabolism elucidated via ²H₂O labeling** [bioRxiv](https://…)
+
+- First bullet of substance.
+
+---
+
+**Early Trials — Phase I–II**
+
+…
+
+---
+```
+
+- Each section starts with its name as a bold line (`**Section name**`) — never a `#` header — followed by
+  a blank line.
+- Each entry is ONE line: optional company tag, then the bold title, then the source link, in that
+  order, e.g. `**[Big Pharma]** **Sanofi shelves amlitelimab** [BioPharma Dive](https://…)`. The
+  title is plain bold text and never a link; the source name carries the link. Omit the tag for
+  academic or non-commercial items. Do not add "—", italics, or anything else to this line.
+- A blank line, then 1–3 bullets, each starting with `- ` (hyphen + space; never `*` or `•`), no
+  nested bullets, then a blank line before the next entry.
+- After the last entry of every section, a blank line, then a `---` divider line, then a blank line.
+  Every section that appears is followed by a divider, including the last one.
+- Sections appear in the fixed order above; omit empty ones.
+- End with a short `**Worth watching**` paragraph (after the final divider) only if genuinely
+  warranted.
 
 # Hard rules
 - Square brackets appear only as the link text of a Markdown link, or as the company tag. Nothing
