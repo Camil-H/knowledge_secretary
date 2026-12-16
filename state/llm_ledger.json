@@ -2,11 +2,11 @@
   "gemini-3.8-flash": {
     "exhausted": false,
     "period": "2026-12-16",
-    "requests": 1
+    "requests": 3
   },
   "gemini-4-hydrogen": {
     "exhausted": false,
     "period": "2026-12-16",
-    "requests": 9
+    "requests": 17
   }
 }
